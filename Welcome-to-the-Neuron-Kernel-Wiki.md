@@ -1,4 +1,3 @@
-Welcome to the Neuron Kernel Wiki
 The Neuron Kernel is the high-fidelity state engine for the Mirror-Code ecosystem. This wiki serves as the technical blueprint for maintaining agentic state across distributed nodes.
 
 🧬 Advanced Kernel Capabilities (v1.3+ Roadmap)
